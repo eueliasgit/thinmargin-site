@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <radialGradient id="mk-planet" cx="0.32" cy="0.22" r="0.9">
+      <stop offset="0" stop-color="#24345A"/><stop offset="0.55" stop-color="#152036"/><stop offset="1" stop-color="#0C1322"/>
+    </radialGradient>
+    <linearGradient id="mk-traj" gradientUnits="userSpaceOnUse" x1="147.9" y1="545.6" x2="597.5" y2="230.8">
+      <stop offset="0" stop-color="#FFB020" stop-opacity="0"/><stop offset="0.45" stop-color="#FFB020" stop-opacity="0.75"/><stop offset="1" stop-color="#FFB020"/>
+    </linearGradient>
+    <filter id="mk-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="19.8"/></filter>
+  </defs>
+  <circle cx="430" cy="470" r="250" fill="url(#mk-planet)"/>
+  <path d="M 183.8 426.6 A 250 250 0 0 1 515.5 235.1" fill="none" stroke="#4A6496" stroke-opacity="0.55" stroke-width="4.8" stroke-linecap="round"/>
+  <path d="M 147.9 545.6 A 292 292 0 0 1 597.5 230.8" fill="none" stroke="url(#mk-traj)" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="597.5" cy="230.8" r="27.5" fill="#FFB020" opacity="0.55" filter="url(#mk-glow)"/>
+  <circle cx="597.5" cy="230.8" r="17.2" fill="#FFE3A3"/>
+</svg>

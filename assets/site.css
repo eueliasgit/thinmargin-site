@@ -1,0 +1,152 @@
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("fonts/Inter-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter Display";
+  src: url("fonts/InterDisplay-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --void: #0a0f1a;
+  --orbit: #121b2e;
+  --line: #26324a;
+  --steel: #8d9aae;
+  --starlight: #eef2f7;
+  --amber: #ffb020;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--void);
+  color: var(--starlight);
+  font: 400 18px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 3rem;
+  flex: 1;
+}
+
+.mark {
+  width: 96px;
+  height: 96px;
+  display: block;
+  margin-bottom: 2rem;
+}
+
+h1,
+h2 {
+  font-family: "Inter Display", "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  margin: 0 0 0.75rem;
+}
+
+h2 {
+  font-size: 1.35rem;
+  margin: 2.5rem 0 0.5rem;
+}
+
+.tagline {
+  color: var(--steel);
+  font-size: 1.2rem;
+  margin: 0 0 2.5rem;
+}
+
+.tagline em {
+  color: var(--amber);
+  font-style: normal;
+}
+
+p,
+li {
+  color: var(--starlight);
+}
+
+.muted {
+  color: var(--steel);
+}
+
+a {
+  color: var(--starlight);
+  text-decoration-color: var(--steel);
+  text-underline-offset: 0.2em;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration-color: var(--starlight);
+}
+
+.button {
+  display: inline-block;
+  margin: 0.5rem 0 1rem;
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  background: var(--starlight);
+  color: var(--void);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #ffffff;
+}
+
+.panel {
+  background: var(--orbit);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  margin: 2rem 0;
+}
+
+.panel p {
+  margin: 0.25rem 0;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--steel);
+  font-size: 0.9rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+footer a {
+  color: var(--steel);
+}
